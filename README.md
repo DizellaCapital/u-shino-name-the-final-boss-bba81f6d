@@ -1,10 +1,10 @@
 # Name the Final Boss
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.13-blue.svg)](main.py)
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/DizellaCapital/u-shino-name-the-final-boss-bba81f6d/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/DizellaCapital/u-shino-name-the-final-boss-bba81f6d/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
-Entry for the [Name the Final Boss](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d) bounty on make.fun.
+Entry for the [Name the Final Boss](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d) bounty on [make.fun](https://make.fun).
 
 ## The name
 
@@ -21,3 +21,7 @@ itself, and stays fresh — no blend of familiar fantasy name parts.
 (fallback `/output/entry.txt`), validates the 1–60 character gate, keeps the
 text plain UTF-8 with no trailing newline, and verifies the write by reading
 it back.
+
+```sh
+python3 main.py
+```
